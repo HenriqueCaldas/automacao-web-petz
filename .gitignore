@@ -1,0 +1,41 @@
+# Diretórios e arquivos do Maven
+/target/
+/out/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+*.bak
+
+# Configurações do IDE (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+*.classpath
+*.project
+*.settings/
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de build
+*.class
+*.jar
+*.war
+
+# Relatórios e evidências
+/screenshots/
+/cucumber-report.html
+/test-output/
+
+# Arquivos gerados por testes
+*.png
+*.jpeg
+*.pdf
+
+# Arquivos de ambiente
+.env
